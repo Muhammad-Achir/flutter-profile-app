@@ -1,0 +1,56 @@
+name: flutter_chat_app
+description: "A new Flutter project."
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  get: ^4.7.2
+  get_storage: ^2.1.1
+  intl: ^0.20.2
+  image_picker: ^1.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/bg_dark_gradient.png
+
+    - assets/images/horoscope/_default.png
+    - assets/images/horoscope/error.png
+    - assets/images/horoscope/aquarius.png
+    - assets/images/horoscope/aries.png
+    - assets/images/horoscope/cancer.png
+    - assets/images/horoscope/capricorn.png
+    - assets/images/horoscope/gemini.png
+    - assets/images/horoscope/leo.png
+    - assets/images/horoscope/libra.png
+    - assets/images/horoscope/pisces.png
+    - assets/images/horoscope/sagittarius.png
+    - assets/images/horoscope/scorpio.png
+    - assets/images/horoscope/taurus.png
+    - assets/images/horoscope/virgo.png
+
+    - assets/images/zodiac/_default.png
+    - assets/images/zodiac/dog.png
+    - assets/images/zodiac/dragon.png
+    - assets/images/zodiac/goat.png
+    - assets/images/zodiac/horse.png
+    - assets/images/zodiac/monkey.png
+    - assets/images/zodiac/ox.png
+    - assets/images/zodiac/pig.png
+    - assets/images/zodiac/rabbit.png
+    - assets/images/zodiac/rat.png
+    - assets/images/zodiac/rooster.png
+    - assets/images/zodiac/snake.png
+    - assets/images/zodiac/tiger.png
